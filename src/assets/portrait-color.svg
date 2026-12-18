@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 995" width="860" height="995">
+  <defs>
+    <linearGradient id="suit" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#a33a2c"/>
+      <stop offset="0.45" stop-color="#5d1a16"/>
+      <stop offset="1" stop-color="#1e0808"/>
+    </linearGradient>
+    <linearGradient id="lapelL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b84633"/>
+      <stop offset="1" stop-color="#6a1f18"/>
+    </linearGradient>
+    <linearGradient id="lapelR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6d211b"/>
+      <stop offset="1" stop-color="#2c0c0a"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0.15" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#ffd9bd"/>
+      <stop offset="0.5" stop-color="#e8ad8a"/>
+      <stop offset="1" stop-color="#9c6450"/>
+    </linearGradient>
+    <linearGradient id="neck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8f5a48"/>
+      <stop offset="1" stop-color="#d29473"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#4b2a21"/>
+      <stop offset="0.5" stop-color="#24120f"/>
+      <stop offset="1" stop-color="#0d0606"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f2d9cf"/>
+    </linearGradient>
+    <linearGradient id="tie" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff4a3a"/>
+      <stop offset="1" stop-color="#8f0b06"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M58 995 C70 838 118 712 252 640 L326 604 L534 604 L608 640 C742 712 790 838 802 995 Z" fill="url(#suit)"/>
+  <path d="M326 604 L430 700 L352 768 L252 640 Z" fill="url(#lapelL)"/>
+  <path d="M534 604 L430 700 L508 768 L608 640 Z" fill="url(#lapelR)"/>
+
+  <path d="M332 584 L430 690 L528 584 L508 556 L352 556 Z" fill="url(#shirt)"/>
+  <path d="M404 646 L456 646 L444 706 L472 888 L430 934 L388 888 L416 706 Z" fill="url(#tie)"/>
+  <path d="M404 646 L430 668 L456 646 L450 630 L410 630 Z" fill="#7c0c07"/>
+
+  <path d="M366 492 L494 492 L504 594 C474 644 386 644 356 594 Z" fill="url(#neck)"/>
+
+  <ellipse cx="290" cy="346" rx="21" ry="38" fill="#eab08d"/>
+  <ellipse cx="570" cy="346" rx="21" ry="38" fill="#b57a60"/>
+  <ellipse cx="430" cy="330" rx="140" ry="172" fill="url(#skin)"/>
+
+  <path d="M292 336 C280 216 344 142 434 142 C530 142 582 218 566 336 C556 286 542 256 520 238 C478 278 414 268 368 234 C338 262 310 294 292 336 Z" fill="url(#hair)"/>
+  <path d="M366 232 C420 272 482 284 522 240 C506 296 446 318 382 296 Z" fill="#1a0c09"/>
+
+  <path d="M342 316 Q378 300 412 314" fill="none" stroke="#3a1d15" stroke-width="11" stroke-linecap="round"/>
+  <path d="M448 314 Q482 300 518 316" fill="none" stroke="#3a1d15" stroke-width="11" stroke-linecap="round"/>
+
+  <ellipse cx="378" cy="348" rx="20" ry="9" fill="#2c1510"/>
+  <ellipse cx="482" cy="348" rx="20" ry="9" fill="#2c1510"/>
+  <circle cx="383" cy="346" r="3" fill="#fff4ee"/>
+  <circle cx="487" cy="346" r="3" fill="#fff4ee"/>
+
+  <path d="M431 356 L424 408 Q432 417 442 408" fill="none" stroke="#b0735a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M396 448 Q431 464 466 448" fill="none" stroke="#9b5f4b" stroke-width="7" stroke-linecap="round"/>
+
+  <path d="M430 700 L430 995" fill="none" stroke="#1e0808" stroke-width="5" opacity="0.65"/>
+  <circle cx="449" cy="806" r="8" fill="#2a0b09"/>
+  <circle cx="449" cy="884" r="8" fill="#2a0b09"/>
+</svg>
